@@ -1,4 +1,4 @@
-# Appendix code: How mental-health ads reach a user without health targeting
+# The Meta Inference Gap: How mental-health ads reach a user without health targeting
 
 IGA 538 Tech, Privacy & the Internet, Harvard Kennedy School. Final project by Alix Dumoulin and Célia Pellet.
 
