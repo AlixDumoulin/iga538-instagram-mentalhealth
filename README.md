@@ -1,6 +1,6 @@
 # The Meta Inference Gap: How mental-health ads reach a user without health targeting
 
-IGA 538 Tech, Privacy & the Internet, Harvard Kennedy School. Final project by Alix Dumoulin and Célia Pellet.
+IGA 538 Technology, Privacy & the Transnational Nature of the Internet, Harvard Kennedy School. Final project by Alix Dumoulin and Célia Pellet.
 
 This folder holds the code behind every number and figure in the paper. It has two scripts:
 
