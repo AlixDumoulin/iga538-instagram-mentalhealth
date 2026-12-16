@@ -2,6 +2,8 @@
 
 IGA 538 Technology, Privacy & the Transnational Nature of the Internet, Harvard Kennedy School. Final project by Alix Dumoulin and Célia Pellet.
 
+For the full Meta data explorer, see this repo: https://github.com/AlixDumoulin/meta-data-explorer. It will allow you to upload your own data (on your own machine) and understand what Meta knows and infers about you.
+
 This folder holds the code behind every number and figure in the paper. It has two scripts:
 
 | Script | What it does |
